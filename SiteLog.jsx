@@ -8,7 +8,7 @@ let _db = null;
 
 const SiteLog = () => {
   const [appState, setAppState] = useState('loading'); // loading | setup | modeSelect | supervisor | employee
-  const [configured, setConfigured] = useState(false);
+  const [configured, setConfigured] = useState(false);h
   const [configInput, setConfigInput] = useState('');
 
   const [supervisorName, setSupervisorName] = useState('');
@@ -76,7 +76,7 @@ const SiteLog = () => {
       onValue(ref(_db, 'tasks'), s => {
         if (s.exists()) {
           const arr = [];
-          s.forEach(c => arr.push({ id: c.key, ...c.val() }));
+          s.forEach(c => { arr.push({ id: c.key, ...c.val() }); });
           setTasks(arr.reverse()); // newest first
         } else {
           setTasks([]);
