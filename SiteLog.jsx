@@ -8,7 +8,7 @@ let _db = null;
 
 const SiteLog = () => {
   const [appState, setAppState] = useState('loading'); // loading | setup | modeSelect | supervisor | employee
-  const [configured, setConfigured] = useState(false);h
+  const [configured, setConfigured] = useState(false);
   const [configInput, setConfigInput] = useState('');
 
   const [supervisorName, setSupervisorName] = useState('');
